@@ -1,6 +1,6 @@
 ## All Linux
 
-### Many a time
+### Used often
 [Simple commands](https://github.com/icqmib/console/wiki/Simple-commands)
 
 ### Archive
