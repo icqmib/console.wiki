@@ -5,6 +5,8 @@
 > `tail -f /path/to/log_file`
 
 ## Change the attribute
+
+**For all**
 > `chmod -R 0755 /path/to/folder`
 
 **Only directory**
