@@ -74,5 +74,5 @@ wget https://raw.githubusercontent.com/pavanjadhaw/gdown.pl/master/gdown.pl && c
 ```
 
 ```console
-./gdown.pl "link to file" file.mp4
+./gdown.pl "link_to_file" file.mp4
 ```
