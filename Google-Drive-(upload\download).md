@@ -68,3 +68,11 @@ gdrive upload backups.tar.gz
 
 ***
 # Download
+
+```console
+wget https://raw.githubusercontent.com/pavanjadhaw/gdown.pl/master/gdown.pl && chmod u+x gdown.pl
+```
+
+```console
+./gdown.pl "link to file" file.mp4
+```
